@@ -96,7 +96,7 @@ img {
     background-repeat: no-repeat;
 }
 /* news ---------------------------------------------------- */
-/*#news {
+#news {
     background-color: skyblue;
     height: 270px;
     margin-bottom: 40px;
@@ -104,10 +104,10 @@ img {
 
 #news .page-title {
     text-align: center;
-}*/
+}
 
 /* footer ------------------------------------------- */
-/*footer {
+footer {
     background-color: #432;
     text-align: center;
     padding: 26px 0;
@@ -115,38 +115,38 @@ img {
 
 footer p {
     color : white;
-}*/
+}
 
 /* news content -------------------------- */
 
 /* 기사 부분 */
-/*article {
-    width : 74%;
-!*    width: 55%;
-    order: 2;*!
-}*/
+article {
+    /*width : 74%;*/
+    width: 55%;
+    order: 2;
+}
 
 /* 사이드바 */
-/*aside {
+aside {
     width: 22%;
-!*    order: 3;*!
-}*/
+    order: 3;
+}
 
 /* 광고 배너 */
-/*.ad {
+.ad {
     width: 15%;
     order: 1;
-}*/
+}
 
 /* 수평 정렬 및 여백 */
-/*.news-content {
+.news-content {
     display: flex;
     justify-content: space-between;
     padding-bottom: 40px;
-}*/
+}
 
 /* 기사 날짜 장식 */
-/*.post-info {
+.post-info {
     position: relative;
     padding-top: 4px;
     padding-bottom: 40px;
@@ -184,10 +184,10 @@ article img {
 
 article p {
     margin-bottom: 1rem;
-}*/
+}
 
 /* side bar -------------------------------------- */
-/*
+
 .sub-title {
     font-size: 1.375rem;
     padding: 0 8px 8px;
@@ -217,20 +217,20 @@ article p {
 aside p {
     padding: 12px 10px;
 }
-*/
+
 
 /* for mobile --------------------------------------- */
 /* 변경 기준이 되는 화면 크기를 브레이크 포인트라고 하며,
 디바이스별로 width는 다르다. 450~760 정도가 기준으로 중간인
 600을 설정했다. */
-/*@media (max-width: 600px) {
+@media (max-width: 600px) {
 
-    !* 제목 문자 크기 축소 *!
+    /* 제목 문자 크기 축소 */
     .page-title {
         font-size: 2.5rem;
     }
 
-    !* nav 글자 크기 및 여백 축소 *!
+    /* nav 글자 크기 및 여백 축소 */
     .main-nav {
         font-size: 1rem;
         margin-top: 10px;
@@ -240,13 +240,13 @@ aside p {
         margin: 0 20px;
     }
 
-    !* logo와 nav의 수직 정렬 *!
+    /* logo와 nav의 수직 정렬 */
     .page-header {
         flex-direction: column;
         align-items: center;
     }
 
-    !* news와 side bar 수직 정렬 *!
+    /* news와 side bar 수직 정렬 */
     .news-content {
         flex-direction: column;
     }
@@ -254,4 +254,4 @@ aside p {
     article, aside {
         width: 100%;
     };
-}*/
+}
